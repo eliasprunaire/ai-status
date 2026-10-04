@@ -5,7 +5,6 @@ node_modules/
 public/data/status.json
 public/data/health.json
 # Glossaire et spécifications de travail locaux, non versionnés
-CONTEXT.md
 GLOSSARY.md
 .scratch/
 
