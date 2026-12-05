@@ -1,0 +1,6 @@
+tier = 0
+verify_fast = [
+  "node test/test.mjs",
+  "node test/releases.mjs",
+]
+direct_paths = ["**"]
