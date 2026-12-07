@@ -32,7 +32,9 @@ Utiliser les sources officielles et le client HTTP existant. Respecter les limit
 
 ## Proposer la PR
 
-Relancer `npm test`, puis décrire le problème, la correction et les vérifications effectuées. Pour l’interface, vérifier le français, l’anglais et la navigation au clavier.
+Ce dépôt est configuré en mode « sans PR » (`tier = 0`, `direct_paths = ["**"]` dans `.agents/workflow.toml` sur `origin/main`) : après vérification locale (`node test/test.mjs` et `node test/releases.mjs`), un agent autorisé peut livrer un commit directement sur `main` via `trunk-land` (jamais par `git push` brut vers `main`, bascule en branche typée et PR sur tout refus).
+
+Pour une contribution externe ou si `trunk-land` refuse, relancer `npm test`, puis décrire le problème, la correction et les vérifications effectuées. Pour l’interface, vérifier le français, l’anglais et la navigation au clavier.
 
 Une collecte réelle (`npm run collect`) contacte les sources ; avec `MISTRAL_API_KEY`, elle consomme des tokens. Ne pas versionner `public/data/status.json`. Distinguer les tests simulés d’une collecte réussie : une CI verte ne prouve pas que chaque fournisseur a été lu.
 
