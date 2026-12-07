@@ -1,4 +1,4 @@
-tier = 0
+tier = 0  # sans PR
 verify_fast = [
   "node test/test.mjs",
   "node test/releases.mjs",
